@@ -1,0 +1,62 @@
+# ==============================
+# Keil uVision / C51 build files
+# ==============================
+# Build output directories (uVision projects use these names)
+**/Objects/
+**/Listings/
+
+# Generated C51 artifacts (also covers files accidentally emitted beside sources)
+*.hex
+*.bin
+*.ihx
+*.obj
+*.o
+*.lnp
+*.lst
+*.m51
+*.map
+*.i
+*.d
+*.crf
+*.build_log.htm
+
+# User-specific uVision layout/debug state; keep the shareable project files
+# (*.uvproj and *.uvopt) under version control.
+*.uvgui
+*.uvgui.*
+*.uvguix
+
+# ==============================
+# Proteus / ISIS generated state
+# ==============================
+# Automatic project backups
+**/Project Backups/
+
+# Per-user Proteus workspace files
+*.workspace
+*.pdsprj.*.workspace
+
+# ==============================
+# General temporary files
+# ==============================
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+*.log
+
+# ==============================
+# Operating-system files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Common editor/tool caches
+# ==============================
+.vs/
+.vscode/
+__pycache__/
+*.py[cod]
